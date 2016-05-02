@@ -1,4 +1,4 @@
-# Queries for the project
+# Queries
 
 ### The Other/Surveillance
 "police drawing" OR "police sketch" OR "help identify" OR "looking to identify" OR "identify this person" OR "Help identify this person"
