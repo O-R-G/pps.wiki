@@ -16,4 +16,4 @@ Get a list of recently tagged media.
 Given a short link, returns the embed code and information about the media associated with that link.
 
 [media_redirect](https://www.instagram.com/developer/embedding/#media_redirect)
-https://www.instagram.com/developer/embedding/#media_redirect
+Given a short link, issues a redirect to that media's JPG file.
