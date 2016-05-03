@@ -4,7 +4,7 @@
 "police drawing" OR "police sketch" OR "help identify" OR "looking to identify" OR "identify this person" OR "Help identify this person"
 
 ### The Other/Surveillance, alternative
-(("seeking the identity of" OR "trying to find this person" OR "seeking this person" OR "looking for this person")) AND NOT "#Amazon"
+("seeking the identity of" OR "trying to find this person" OR "seeking this person" OR "looking for this person") -#Amazon
 
 ### Transformation
 
